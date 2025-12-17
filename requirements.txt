@@ -1,0 +1,12 @@
+# PDF Processing
+PyPDF2==3.0.1
+
+# Embeddings and ML
+sentence-transformers==2.2.2
+torch==2.1.0
+
+# Vector Database
+pinecone-client==3.0.0
+
+# Progress bars and utilities
+tqdm==4.66.1

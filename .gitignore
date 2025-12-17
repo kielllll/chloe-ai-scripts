@@ -1,0 +1,6 @@
+# env
+.env
+
+# input and output files
+books/*
+chunks.json
